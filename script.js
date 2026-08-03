@@ -10,51 +10,7 @@ function mensagem() {
 
 }
 
-// ===============================
-// Relógio
-// ===============================
 
-function atualizarRelogio() {
-
-    const agora = new Date();
-
-    let horas = agora.getHours();
-    let minutos = agora.getMinutes();
-    let segundos = agora.getSeconds();
-
-    if (horas < 10) horas = "0" + horas;
-    if (minutos < 10) minutos = "0" + minutos;
-    if (segundos < 10) segundos = "0" + segundos;
-
-    document.getElementById("relogio").innerHTML =
-        "🕒 Horário: " + horas + ":" + minutos + ":" + segundos;
-
-}
-
-setInterval(atualizarRelogio, 1000);
-
-atualizarRelogio();
-
-
-// ===============================
-// Contador de visitantes
-// ===============================
-
-let visitantes = Math.floor(Math.random() * 5000) + 15000;
-
-document.getElementById("contador").innerHTML =
-    "💖 Visitante nº " + visitantes;
-
-
-// ===============================
-// Mensagem de boas-vindas
-// ===============================
-
-setTimeout(function () {
-
-    alert("🌸 Seja bem-vinda ao Studio Glamour!\n\nConheça nossos serviços de cabelos, unhas e maquiagem! 💖");
-
-}, 800);
 
 
 // ===============================
