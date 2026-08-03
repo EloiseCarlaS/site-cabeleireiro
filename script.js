@@ -1,6 +1,3 @@
-// ===============================
-// Botão de agendamento
-// ===============================
 
 function mensagem() {
 
@@ -10,9 +7,7 @@ function mensagem() {
 
 }
 
-// ===============================
-// Relógio
-// ===============================
+
 
 function atualizarRelogio() {
 
@@ -36,9 +31,7 @@ setInterval(atualizarRelogio, 1000);
 atualizarRelogio();
 
 
-// ===============================
-// Contador de visitantes
-// ===============================
+
 
 let visitantes = Math.floor(Math.random() * 5000) + 15000;
 
@@ -46,9 +39,7 @@ document.getElementById("contador").innerHTML =
     "💖 Visitante nº " + visitantes;
 
 
-// ===============================
-// Mensagem de boas-vindas
-// ===============================
+
 
 setTimeout(function () {
 
@@ -57,9 +48,6 @@ setTimeout(function () {
 }, 800);
 
 
-// ===============================
-// Destacar menu ao passar o mouse
-// ===============================
 
 const links = document.querySelectorAll("nav a");
 
@@ -80,9 +68,6 @@ links.forEach(link => {
 });
 
 
-// ===============================
-// Efeito nas imagens
-// ===============================
 
 const imagens = document.querySelectorAll(".card img");
 
